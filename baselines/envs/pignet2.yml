@@ -1,0 +1,16 @@
+name: pact-pignet2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pandas=3.0.5
+  - rdkit=2025.03.6
+  - pymol-open-source=3.1.0
+  - openbabel=3.1.1
+  - pip
+  - pip:
+      - scipy==1.17.1
+      - torch==2.13.0
+      - torch-geometric==2.8.0.post1
+      - omegaconf==2.3.1

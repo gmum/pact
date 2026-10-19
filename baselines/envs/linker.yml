@@ -1,0 +1,20 @@
+name: pact-linker
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.14
+  - numpy=2.5.3
+  - pandas=3.0.5
+  - rdkit=2024.09.6
+  - pymol-open-source=3.1.0
+  - pip
+  - pip:
+      - scipy==1.18.1
+      - torch==2.14.0
+      - torch-geometric==2.7.0
+      - esm==3.2.1.post1
+      - transformers==4.48.1
+      - biopython==1.88
+      - scikit-learn==1.9.1
+      - openbabel==3.2.1
+      - plip==3.0.0

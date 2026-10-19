@@ -1,0 +1,6 @@
+name: pact-censible-tools
+channels:
+  - conda-forge
+dependencies:
+  - openbabel=3.1.1
+  - smina=2020.12.10

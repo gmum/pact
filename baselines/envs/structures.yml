@@ -1,0 +1,15 @@
+name: pact-structures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.18
+  - numpy=1.22.4
+  - pymol-open-source=2.5.0
+  - openbabel=3.1.1
+  - rdkit=2022.03.4
+  - pip
+  - pip:
+      - pandas==1.4.3
+      - scipy==1.7.2
+      - torch==1.9.1
+      - tqdm==4.64.0
